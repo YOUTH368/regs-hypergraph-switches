@@ -1,0 +1,17 @@
+../regs-hypergraph-switches/RegsHyperSwitch.lean
+HyperCycles.lean
+HyperCube.lean
+HyperPaths.lean
+HyperPadding.lean
+HyperIsolates.lean
+HyperBudget.lean
+HyperPatterns.lean
+HyperTable.lean
+HyperParts.lean
+HyperStrict.lean
+HyperCancellation.lean
+HyperTrades.lean
+HyperConsequences.lean
+HyperWeights.lean
+HyperForce.lean
+HyperMain.lean
